@@ -1,0 +1,26 @@
+هيكلة المشروع (3 مستويات كحد أقصى)
+تاريخ الإنشاء: 12/21/2025 03:41:58
+============================
+├── [Installer]
+│   ├── SmartCleaner.iss
+├── [Services]
+│   ├── BackupService.cs
+│   ├── ConfigService.cs
+│   ├── LoggerService.cs
+│   ├── NotificationService.cs
+│   ├── UpdateService.cs
+├── [Tests]
+│   ├── TestSuite.cs
+├── [Utils]
+│   ├── PerformanceOptimizer.cs
+│   ├── StartupManager.cs
+├── [Views]
+│   ├── BackupForm.cs
+│   ├── MainForm.cs
+│   ├── ReportForm.cs
+│   ├── SettingsForm.cs
+│   ├── ThemeForm.cs
+│   ├── UpdatedMainForm.cs
+├── Program.cs
+├── README_ARABIC.md
+├── SmartCleaner.csproj

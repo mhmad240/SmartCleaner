@@ -1,0 +1,35 @@
+{
+  "ThemeName": "الوضع الفاتح",
+  "IsDarkMode": false,
+  "Colors": {
+    "Primary": "#0078D7",
+    "Secondary": "#0063B1",
+    "Background": "#FFFFFF",
+    "Panel": "#F5F5F5",
+    "Text": "#323232",
+    "TextSecondary": "#666666",
+    "Border": "#E0E0E0",
+    "Success": "#28A745",
+    "Warning": "#FFC107",
+    "Error": "#DC3545",
+    "Info": "#17A2B8"
+  },
+  "Fonts": {
+    "Primary": "Segoe UI",
+    "Secondary": "Segoe UI",
+    "Monospace": "Consolas",
+    "BaseSize": 10,
+    "HeadingSize": 14,
+    "TitleSize": 16
+  },
+  "Controls": {
+    "ButtonRadius": 4,
+    "PanelRadius": 6,
+    "BorderWidth": 1,
+    "ShadowEnabled": false
+  },
+  "Animations": {
+    "HoverEffect": true,
+    "TransitionSpeed": 200
+  }
+}

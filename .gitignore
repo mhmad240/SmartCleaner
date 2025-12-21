@@ -1,0 +1,41 @@
+## Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## .NET Core / .NET
+bin/
+obj/
+publish/
+[Pp]ublish/
+
+# Logs
+Logs/
+*.log
+
+# User-specific settings/config
+appsettings.json
+config.json
+*.cache
+
+# Temporary files
+*.tmp
+*.swp
+
+# Build results
+*.exe
+*.dll
+*.pdb
+*.msi
+*.nupkg
+*.zip
+
+# Installer artifacts (Inno Setup)
+Installer/Output/
+
+# VS Code
+.vscode/
+
+# PowerShell temporary execution artifacts
+*.clixml

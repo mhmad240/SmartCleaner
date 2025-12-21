@@ -1,0 +1,35 @@
+{
+  "ThemeName": "الوضع الداكن",
+  "IsDarkMode": true,
+  "Colors": {
+    "Primary": "#0097FB",
+    "Secondary": "#0086E0",
+    "Background": "#1E1E1E",
+    "Panel": "#2D2D2D",
+    "Text": "#E0E0E0",
+    "TextSecondary": "#A0A0A0",
+    "Border": "#404040",
+    "Success": "#20C997",
+    "Warning": "#FFD43B",
+    "Error": "#FA5252",
+    "Info": "#15AABF"
+  },
+  "Fonts": {
+    "Primary": "Segoe UI",
+    "Secondary": "Segoe UI",
+    "Monospace": "Cascadia Code",
+    "BaseSize": 10,
+    "HeadingSize": 14,
+    "TitleSize": 16
+  },
+  "Controls": {
+    "ButtonRadius": 4,
+    "PanelRadius": 6,
+    "BorderWidth": 1,
+    "ShadowEnabled": true
+  },
+  "Animations": {
+    "HoverEffect": true,
+    "TransitionSpeed": 200
+  }
+}

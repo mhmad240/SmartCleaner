@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- معلومات التطبيق -->
+  <data name="AppTitle" xml:space="preserve">
+    <value>🧹 Smart Cleaner - أداة التنظيف الذكي</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>أداة تنظيف متكاملة للمتصفحات والنظام - محولة من PowerShell إلى C#</value>
+  </data>
+  
+  <!-- أزرار القائمة الرئيسية -->
+  <data name="MenuFile" xml:space="preserve">
+    <value>ملف</value>
+  </data>
+  <data name="MenuView" xml:space="preserve">
+    <value>عرض</value>
+  </data>
+  <data name="MenuTools" xml:space="preserve">
+    <value>الأدوات</value>
+  </data>
+  <data name="MenuHelp" xml:space="preserve">
+    <value>مساعدة</value>
+  </data>
+  
+  <!-- عناصر قائمة الملف -->
+  <data name="MenuSaveLog" xml:space="preserve">
+    <value>حفظ السجل</value>
+  </data>
+  <data name="MenuClearLog" xml:space="preserve">
+    <value>مسح السجل</value>
+  </data>
+  <data name="MenuExit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  
+  <!-- عناصر قائمة العرض -->
+  <data name="MenuLightMode" xml:space="preserve">
+    <value>الوضع الفاتح</value>
+  </data>
+  <data name="MenuDarkMode" xml:space="preserve">
+    <value>الوضع الداكن</value>
+  </data>
+  
+  <!-- عناصر قائمة الأدوات -->
+  <data name="MenuAppSettings" xml:space="preserve">
+    <value>إعدادات التطبيق</value>
+  </data>
+  <data name="MenuThemeSettings" xml:space="preserve">
+    <value>إعدادات الثيم</value>
+  </data>
+  <data name="MenuBackupSettings" xml:space="preserve">
+    <value>النسخ الاحتياطي</value>
+  </data>
+  
+  <!-- عناصر قائمة المساعدة -->
+  <data name="MenuUserGuide" xml:space="preserve">
+    <value>دليل المستخدم</value>
+  </data>
+  <data name="MenuAbout" xml:space="preserve">
+    <value>حول البرنامج</value>
+  </data>
+  <data name="MenuSupport" xml:space="preserve">
+    <value>الدعم الفني</value>
+  </data>
+  
+  <!-- تبويبات الواجهة الرئيسية -->
+  <data name="TabDashboard" xml:space="preserve">
+    <value>🏠 الرئيسية</value>
+  </data>
+  <data name="TabCleaning" xml:space="preserve">
+    <value>🧹 التنظيف</value>
+  </data>
+  <data name="TabScanning" xml:space="preserve">
+    <value>🔍 المسح</value>
+  </data>
+  <data name="TabReports" xml:space="preserve">
+    <value>📊 التقارير</value>
+  </data>
+  <data name="TabSettings" xml:space="preserve">
+    <value>⚙️ الإعدادات</value>
+  </data>
+  <data name="TabHelp" xml:space="preserve">
+    <value>❓ المساعدة</value>
+  </data>
+  
+  <!-- عناصر تبويب الرئيسية -->
+  <data name="DashboardTitle" xml:space="preserve">
+    <value>لوحة التحكم</value>
+  </data>
+  <data name="WelcomeMessage" xml:space="preserve">
+    <value>مرحباً بك، {0}</value>
+  </data>
+  <data name="QuickActions" xml:space="preserve">
+    <value>⚡ إجراءات سريعة</value>
+  </data>
+  <data name="BtnQuickClean" xml:space="preserve">
+    <value>تنظيف سريع للمتصفحات</value>
+  </data>
+  <data name="BtnTempClean" xml:space="preserve">
+    <value>مسح الملفات المؤقتة</value>
+  </data>
+  <data name="BtnQuickReport" xml:space="preserve">
+    <value>إنشاء تقرير سريع</value>
+  </data>
+  
+  <!-- عناصر تبويب التنظيف -->
+  <data name="CleaningTitle" xml:space="preserve">
+    <value>تنظيف النظام</value>
+  </data>
+  <data name="BrowserCleaning" xml:space="preserve">
+    <value>🌐 تنظيف المتصفحات</value>
+  </data>
+  <data name="BtnCleanChrome" xml:space="preserve">
+    <value>تنظيف Chrome</value>
+  </data>
+  <data name="BtnCleanEdge" xml:space="preserve">
+    <value>تنظيف Edge</value>
+  </data>
+  <data name="BtnCleanAllBrowsers" xml:space="preserve">
+    <value>تنظيف جميع المتصفحات</value>
+  </data>
+  <data name="SystemCleaning" xml:space="preserve">
+    <value>💻 تنظيف ملفات النظام</value>
+  </data>
+  <data name="BtnTempFiles" xml:space="preserve">
+    <value>الملفات المؤقتة</value>
+  </data>
+  <data name="BtnRecycleBin" xml:space="preserve">
+    <value>سلة المحذوفات</value>
+  </data>
+  <data name="BtnAllSystem" xml:space="preserve">
+    <value>تنظيف شامل للنظام</value>
+  </data>
+  
+  <!-- عناصر تبويب المسح -->
+  <data name="ScanningTitle" xml:space="preserve">
+    <value>مسح الملفات</value>
+  </data>
+  <data name="BtnQuickScan" xml:space="preserve">
+    <value>بدء المسح السريع</value>
+  </data>
+  <data name="BtnAdvancedScan" xml:space="preserve">
+    <value>مسح متقدم</value>
+  </data>
+  <data name="BtnFindDuplicates" xml:space="preserve">
+    <value>البحث عن الملفات المكررة</value>
+  </data>
+  
+  <!-- عناصر تبويب التقارير -->
+  <data name="ReportsTitle" xml:space="preserve">
+    <value>التقارير والإحصائيات</value>
+  </data>
+  <data name="BtnGenerateReport" xml:space="preserve">
+    <value>إنشاء تقرير جديد</value>
+  </data>
+  <data name="BtnViewHistory" xml:space="preserve">
+    <value>عرض التقارير السابقة</value>
+  </data>
+  <data name="BtnExportReport" xml:space="preserve">
+    <value>تصدير التقرير</value>
+  </data>
+  
+  <!-- عناصر تبويب الإعدادات -->
+  <data name="SettingsTitle" xml:space="preserve">
+    <value>إعدادات التطبيق</value>
+  </data>
+  <data name="BtnAppSettings" xml:space="preserve">
+    <value>إعدادات التطبيق</value>
+  </data>
+  <data name="BtnThemeSettings" xml:space="preserve">
+    <value>إعدادات الثيم</value>
+  </data>
+  <data name="BtnBackupSettings" xml:space="preserve">
+    <value>النسخ الاحتياطي</value>
+  </data>
+  
+  <!-- عناصر تبويب المساعدة -->
+  <data name="HelpTitle" xml:space="preserve">
+    <value>المساعدة والدعم</value>
+  </data>
+  <data name="BtnUserGuide" xml:space="preserve">
+    <value>دليل المستخدم</value>
+  </data>
+  <data name="BtnAbout" xml:space="preserve">
+    <value>حول البرنامج</value>
+  </data>
+  <data name="BtnSupport" xml:space="preserve">
+    <value>الدعم الفني</value>
+  </data>
+  
+  <!-- عناصر القسم الأيسر -->
+  <data name="ExecutionLogTitle" xml:space="preserve">
+    <value>📋 سجل التنفيذ والنتائج</value>
+  </data>
+  <data name="StatisticsTitle" xml:space="preserve">
+    <value>📊 الإحصائيات</value>
+  </data>
+  <data name="StatsSpaceFreed" xml:space="preserve">
+    <value>المساحة المحررة</value>
+  </data>
+  <data name="StatsFilesDeleted" xml:space="preserve">
+    <value>الملفات المحذوفة</value>
+  </data>
+  <data name="StatsLastClean" xml:space="preserve">
+    <value>آخر تنظيف</value>
+  </data>
+  <data name="StatsRuntime" xml:space="preserve">
+    <value>وقت التشغيل</value>
+  </data>
+  <data name="StatsSystemStatus" xml:space="preserve">
+    <value>حالة النظام</value>
+  </data>
+  <data name="StatusReady" xml:space="preserve">
+    <value>جاهز</value>
+  </data>
+  <data name="StatusActive" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="StatusNotPerformed" xml:space="preserve">
+    <value>لم يتم</value>
+  </data>
+  
+  <!-- رسائل الحالة -->
+  <data name="StatusLightMode" xml:space="preserve">
+    <value>الوضع الفاتح</value>
+  </data>
+  <data name="StatusDarkMode" xml:space="preserve">
+    <value>الوضع الداكن</value>
+  </data>
+  <data name="StatusSplitter" xml:space="preserve">
+    <value>التقسيم: {0}px</value>
+  </data>
+  
+  <!-- رسائل السجل -->
+  <data name="LogLoadingMainForm" xml:space="preserve">
+    <value>تم تحميل الواجهة الرئيسية بنجاح</value>
+  </data>
+  <data name="LogReady" xml:space="preserve">
+    <value>جاهز للاستخدام</value>
+  </data>
+  <data name="LogServicesInitialized" xml:space="preserve">
+    <value>تم تهيئة جميع الخدمات والواجهة</value>
+  </data>
+  <data name="LogSwitchedToLight" xml:space="preserve">
+    <value>تم التبديل إلى الوضع الفاتح</value>
+  </data>
+  <data name="LogSwitchedToDark" xml:space="preserve">
+    <value>تم التبديل إلى الوضع الداكن</value>
+  </data>
+  <data name="LogCommandExecuted" xml:space="preserve">
+    <value>تم تنفيذ الأمر: {0}</value>
+  </data>
+  <data name="LogClearingLog" xml:space="preserve">
+    <value>تم مسح سجل التنفيذ</value>
+  </data>
+  <data name="LogClosingApp" xml:space="preserve">
+    <value>جاري إغلاق التطبيق...</value>
+  </data>
+  
+  <!-- رسائل التنظيف -->
+  <data name="LogStartingClean" xml:space="preserve">
+    <value>بدء تنظيف {0}...</value>
+  </data>
+  <data name="LogCleanSuccess" xml:space="preserve">
+    <value>تم تنظيف {0} بنجاح</value>
+  </data>
+  <data name="LogCleanFailed" xml:space="preserve">
+    <value>فشل تنظيف {0}: {1}</value>
+  </data>
+  <data name="LogSpaceFreed" xml:space="preserve">
+    <value>المساحة المحررة: {0}</value>
+  </data>
+  <data name="LogFilesDeleted" xml:space="preserve">
+    <value>الملفات المحذوفة: {0}</value>
+  </data>
+  <data name="LogCleanError" xml:space="preserve">
+    <value>خطأ في تنظيف {0}: {1}</value>
+  </data>
+  
+  <!-- رسائل المسح -->
+  <data name="LogStartingQuickScan" xml:space="preserve">
+    <value>جاري المسح السريع...</value>
+  </data>
+  <data name="LogStartingAdvancedScan" xml:space="preserve">
+    <value>جاري المسح المتقدم...</value>
+  </data>
+  <data name="LogFindingDuplicates" xml:space="preserve">
+    <value>جاري البحث عن الملفات المكررة...</value>
+  </data>
+  
+  <!-- رسائل التقارير -->
+  <data name="LogGeneratingQuickReport" xml:space="preserve">
+    <value>جاري إنشاء تقرير سريع...</value>
+  </data>
+  <data name="LogGeneratingReport" xml:space="preserve">
+    <value>جاري إنشاء تقرير جديد...</value>
+  </data>
+  <data name="LogLoadingHistory" xml:space="preserve">
+    <value>جاري تحميل سجل التقارير...</value>
+  </data>
+  <data name="LogExportingReport" xml:space="preserve">
+    <value>جاري تصدير التقرير...</value>
+  </data>
+  
+  <!-- رسائل الإعدادات -->
+  <data name="LogOpeningAppSettings" xml:space="preserve">
+    <value>فتح إعدادات التطبيق...</value>
+  </data>
+  <data name="LogOpeningThemeSettings" xml:space="preserve">
+    <value>فتح إعدادات الثيم...</value>
+  </data>
+  <data name="LogOpeningBackupSettings" xml:space="preserve">
+    <value>فتح إعدادات النسخ الاحتياطي...</value>
+  </data>
+  
+  <!-- رسائل المساعدة -->
+  <data name="LogOpeningUserGuide" xml:space="preserve">
+    <value>فتح دليل المستخدم...</value>
+  </data>
+  <data name="LogOpeningAbout" xml:space="preserve">
+    <value>فتح معلومات عن البرنامج...</value>
+  </data>
+  <data name="LogOpeningSupport" xml:space="preserve">
+    <value>فتح معلومات الدعم الفني...</value>
+  </data>
+  
+  <!-- رسائل الأخطاء -->
+  <data name="LogServiceNotAvailable" xml:space="preserve">
+    <value>خدمة التنظيف غير متوفرة</value>
+  </data>
+  <data name="LogSaveFailed" xml:space="preserve">
+    <value>فشل حفظ السجل: {0}</value>
+  </data>
+  <data name="LogSaveSuccess" xml:space="preserve">
+    <value>تم حفظ السجل إلى: {0}</value>
+  </data>
+  
+  <!-- أسماء المكونات -->
+  <data name="ComponentTempFiles" xml:space="preserve">
+    <value>الملفات المؤقتة</value>
+  </data>
+  <data name="ComponentRecycleBin" xml:space="preserve">
+    <value>سلة المحذوفات</value>
+  </data>
+  <data name="ComponentLogFiles" xml:space="preserve">
+    <value>ملفات السجلات</value>
+  </data>
+  <data name="ComponentAllSystem" xml:space="preserve">
+    <value>جميع مكونات النظام</value>
+  </data>
+  <data name="ComponentDNSCache" xml:space="preserve">
+    <value>ذاكرة DNS</value>
+  </data>
+  <data name="ComponentProxySettings" xml:space="preserve">
+    <value>إعدادات Proxy</value>
+  </data>
+  <data name="ComponentAllNetwork" xml:space="preserve">
+    <value>جميع إعدادات الشبكة</value>
+  </data>
+  
+  <!-- رسائل التأكيد -->
+  <data name="ConfirmQuickClean" xml:space="preserve">
+    <value>هل تريد تنظيف كاش جميع المتصفحات بشكل سريع؟</value>
+  </data>
+  <data name="ConfirmTempClean" xml:space="preserve">
+    <value>هل تريد مسح جميع الملفات المؤقتة للنظام؟</value>
+  </data>
+  <data name="ConfirmBrowserClean" xml:space="preserve">
+    <value>هل تريد تنظيف متصفح {0}؟\nالوضع: {1}</value>
+  </data>
+  <data name="ConfirmSystemClean" xml:space="preserve">
+    <value>هل تريد تنظيف {0}؟</value>
+  </data>
+  <data name="ConfirmNetworkClean" xml:space="preserve">
+    <value>هل تريد تنظيف {0}؟\nملاحظة: قد تحتاج صلاحيات مسؤول</value>
+  </data>
+  <data name="ConfirmClearLog" xml:space="preserve">
+    <value>هل تريد مسح سجل التنفيذ بالكامل؟</value>
+  </data>
+  <data name="ConfirmExit" xml:space="preserve">
+    <value>هل تريد الخروج من البرنامج؟</value>
+  </data>
+  
+  <!-- عناوين الحوارات -->
+  <data name="DialogQuickClean" xml:space="preserve">
+    <value>تنظيف سريع للمتصفحات</value>
+  </data>
+  <data name="DialogTempClean" xml:space="preserve">
+    <value>مسح الملفات المؤقتة</value>
+  </data>
+  <data name="DialogBrowserClean" xml:space="preserve">
+    <value>تنظيف {0}</value>
+  </data>
+  <data name="DialogSystemClean" xml:space="preserve">
+    <value>تنظيف {0}</value>
+  </data>
+  <data name="DialogNetworkClean" xml:space="preserve">
+    <value>تنظيف {0}</value>
+  </data>
+  <data name="DialogClearLog" xml:space="preserve">
+    <value>تأكيد المسح</value>
+  </data>
+  <data name="DialogExit" xml:space="preserve">
+    <value>تأكيد الخروج</value>
+  </data>
+  
+  <!-- رسائل المعلومات -->
+  <data name="InfoAbout" xml:space="preserve">
+    <value>Smart Cleaner - أداة التنظيف الذكي\nالإصدار: 1.0.0\nالمنصة: .NET 8.0 Windows Forms\nاللغة: C# مع دعم كامل للعربية\nالوصف: تحويل من PowerShell إلى C# مع تحسينات كبيرة\n\nالمميزات:\n• تنظيف المتصفحات (Chrome, Edge, Firefox)\n• تنظيف ملفات النظام المؤقتة\n• مسح سلة المحذوفات\n• تنظيف إعدادات الشبكة\n• واجهة مستخدم عربية كاملة\n• دعم الوضع الفاتح/الداكن\n• سجل تنفيذ متقدم\n• إحصائيات مفصلة</value>
+  </data>
+  <data name="InfoHelp" xml:space="preserve">
+    <value>دليل الاستخدام السريع:\n\n🏠 الرئيسية - لوحة التحكم والإجراءات السريعة\n🧹 التنظيف - تنظيف المتصفحات وملفات النظام\n🔍 المسح - مسح الملفات والتحليل\n📊 التقارير - عرض وتصدير التقارير\n⚙️ الإعدادات - تخصيص التطبيق\n❓ المساعدة - الدليل والدعم\n\nنصائح:\n1. أغلق المتصفحات قبل التنظيف\n2. استخدم وضع الاختبار أولاً\n3. احتفظ بنسخ احتياطية\n4. راجع السجلات للاستكشاف</value>
+  </data>
+  <data name="InfoSupport" xml:space="preserve">
+    <value>الدعم الفني:\n\nللإبلاغ عن مشاكل أو اقتراح تحسينات:\n1. تحقق من ملفات السجل في:\n   %LOCALAPPDATA%\\SmartCleaner\\Logs\\\n2. تأكد من تثبيت .NET 8.0 Runtime\n3. شغّل التطبيق كمسؤول للعمليات المتقدمة\n4. أغلق جميع المتصفحات قبل التنظيف\n\nفي حالة استمرار المشكلة:\n• أعد تشغيل التطبيق\n• أعد تعيين الإعدادات إلى الافتراضية\n• تحقق من صلاحيات الملفات</value>
+  </data>
+  
+  <!-- وحدات القياس -->
+  <data name="UnitBytes" xml:space="preserve">
+    <value>بايت</value>
+  </data>
+  <data name="UnitKB" xml:space="preserve">
+    <value>كيلوبايت</value>
+  </data>
+  <data name="UnitMB" xml:space="preserve">
+    <value>ميجابايت</value>
+  </data>
+  <data name="UnitGB" xml:space="preserve">
+    <value>جيجابايت</value>
+  </data>
+  <data name="UnitTB" xml:space="preserve">
+    <value>تيرابايت</value>
+  </data>
+  
+  <!-- تنسيق الوقت -->
+  <data name="TimeFormatHours" xml:space="preserve">
+    <value>{0}س {1}د {2}ث</value>
+  </data>
+  <data name="TimeFormatMinutes" xml:space="preserve">
+    <value>{0}د {1}ث</value>
+  </data>
+  <data name="TimeFormatSeconds" xml:space="preserve">
+    <value>{0}ث</value>
+  </data>
+</root>

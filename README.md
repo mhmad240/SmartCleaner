@@ -32,11 +32,16 @@
 
 ---
 
-## 📦 طريقة التشغيل (النسخة المحمولة)
-البرنامج مصمم ليكون **Portable** (محمول)، مما يعني:
-1.  لا حاجة للتثبيت.
-2.  قم بتشغيل ملف `SmartCleaner.exe` مباشرة.
-3.  يتم استخراج كافة الموارد والسكربتات ذاتياً داخل الذاكرة لضمان السرعة.
+## 📦 How to Run
+
+### 1. Installer Version
+Recommended for a full experience, including desktop shortcuts and start menu integration.
+
+### 2. Portable Version
+The program is designed to be **Portable**, meaning:
+1. No installation required.
+2. Run `SmartCleaner.exe` directly.
+3. All resources and scripts are self-extracted in memory for speed.
 
 ---
 

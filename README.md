@@ -4,6 +4,15 @@
 
 ---
 
+## 🚀 Downloads
+
+| Version | Direct Link |
+| :--- | :--- |
+| **Installer (Setup)** | [Download SmartCleaner_v1.0_Setup.exe](https://github.com/mhmad240/SmartCleaner/raw/main/Installer/Output/SmartCleaner_v1.0_Setup.exe) |
+| **Portable Version** | [Download SmartCleaner_v1.0_Portable.zip](https://github.com/mhmad240/SmartCleaner/raw/main/SmartCleaner_v1.0_Portable.zip) |
+
+---
+
 ## 💎 المميزات الاستثنائية
 
 ### 🎨 واجهة مستخدم احترافية (Premium UI)

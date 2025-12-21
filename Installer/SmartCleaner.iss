@@ -16,7 +16,6 @@
 ; لا تغير AppId عند إصدار تحديثات للتطبيق
 AppId={{8A8B1C2D-3E4F-5A6B-7C8D-9E0F1A2B3C4D}
 AppName={#MyAppName}
-AppNameAr={#MyAppNameAr}
 AppVersion={#MyAppVersion}
 ;AppVerName={#MyAppName} {#MyAppVersion}
 AppPublisher={#MyAppPublisher}
@@ -98,10 +97,18 @@ Type: dirifempty; Name: "{app}"
 
 [Code]
 // كود باسكال مخصص للتعامل مع التثبيت
+function CheckIsDotNetInstalled(const FrameworkName, Version: string): Boolean;
+var
+  InstallKey: string;
+begin
+  InstallKey := 'SOFTWARE\dotnet\Setup\InstalledVersions\' + FrameworkName;
+  Result := RegKeyExists(HKLM, InstallKey) or RegKeyExists(HKCU, InstallKey);
+end;
+
 function InitializeSetup(): Boolean;
 begin
   // التحقق من إصدار .NET
-  if not IsDotNetInstalled('Microsoft.NETCore.App', '8.0.0') then
+  if not CheckIsDotNetInstalled('Microsoft.NETCore.App', '8.0.0') then
   begin
     MsgBox('يتطلب التطبيق .NET 8.0 Runtime.' + #13#10 +
            'الرجاء تنزيله من موقع Microsoft الرسمي ثم إعادة تشغيل التثبيت.',
@@ -114,14 +121,6 @@ begin
   end;
 end;
 
-function IsDotNetInstalled(const FrameworkName, Version: string): Boolean;
-var
-  InstallKey: string;
-begin
-  InstallKey := 'SOFTWARE\dotnet\Setup\InstalledVersions\' + FrameworkName;
-  Result := RegKeyExists(HKLM, InstallKey) or RegKeyExists(HKCU, InstallKey);
-end;
-
 procedure CurStepChanged(CurStep: TSetupStep);
 begin
   if CurStep = ssPostInstall then
@@ -131,9 +130,9 @@ begin
     ForceDirectories(ExpandConstant('{userappdata}\SmartCleaner\Backups'));
     ForceDirectories(ExpandConstant('{userappdata}\SmartCleaner\Config'));
     
-    // نسخ ملفات التكوين الافتراضية
-    FileCopy(ExpandConstant('{app}\config.default.json'), 
-             ExpandConstant('{userappdata}\SmartCleaner\Config\config.json'), False);
+    // نسخ ملفات التكوين الافتراضية (تم تعطيله لأن التطبيق يقوم بإنشائها تلقائياً)
+    // FileCopy(ExpandConstant('{app}\config.default.json'), 
+    //          ExpandConstant('{userappdata}\SmartCleaner\Config\config.json'), False);
   end;
 end;
 
